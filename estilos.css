@@ -1,0 +1,498 @@
+/* VARIABLES - Paleta de colores del sitio */
+:root {
+    --color-fondo: #f3fcf8;
+    --color-primario: #7bc8a4;
+    --color-secundario: #8ed8f8;
+    --color-texto: #355c57;
+    --color-tarjeta: #ffffff;
+    --fuente: 'Segoe UI', sans-serif;
+}
+
+/* RESET - Borrar estilos por defecto del navegador */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    font-family: var(--fuente);
+    line-height: 1.7;
+}
+
+/* NAVEGACIÓN */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    background-color: #ffffff;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+    position: sticky;
+    top: 0;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--color-primario);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: var(--color-texto);
+    text-decoration: none;
+    font-size: 0.95rem;
+}
+
+nav a:hover {
+    color: var(--color-secundario);
+}
+
+nav a.activo {
+    color: var(--color-primario);
+    font-weight: bold;
+    border-bottom: 2px solid var(--color-primario);
+    padding-bottom: 3px;
+}
+
+/* ===================================================
+   SECCIÓN INICIO
+   =================================================== */
+
+#inicio {
+    text-align: center;
+    padding: 120px 20px;
+}
+
+#inicio h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.nombre {
+    color: var(--color-primario);
+}
+
+#inicio p {
+    max-width: 650px;
+    margin: 0 auto 30px;
+    font-size: 1.1rem;
+}
+
+.boton {
+    display: inline-block;
+    background-color: var(--color-primario);
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.boton:hover {
+    background-color: var(--color-secundario);
+}
+
+/* ===================================================
+   FOOTER
+   =================================================== */
+
+footer {
+    text-align: center;
+    padding: 30px;
+    background-color: #dff6ee;
+    font-size: 0.9rem;
+}
+
+
+
+/* ===================================================
+   SECCIÓN SOBRE MÍ
+   =================================================== */
+
+#sobre-mi {
+    text-align: center;
+    padding: 80px 20px;
+    flex: 1;
+}
+
+#sobre-mi h2 {
+    font-size: 2rem;
+    margin-bottom: 30px;  /*botonnn */
+    color: var(--color-primario);
+}
+
+.perfil {
+    background-color: var(--color-tarjeta);
+    max-width: 500px;
+    margin: auto;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+.perfil img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 20px;
+}
+
+.perfil p {
+    font-size: 1rem;
+    line-height: 1.8;
+}
+
+#sobre-mi .boton {
+    display: inline-block;
+    margin-top: 30px;
+}
+
+/* ===================================================
+   SECCIÓN HOBBIES
+   =================================================== */
+
+#hobbies {
+    text-align: center;
+    padding: 80px 20px;
+    flex: 1;
+}
+
+#hobbies h2 {
+    font-size: 2rem;
+    margin-bottom: 35px;
+    color: var(--color-primario);
+}
+
+.contenedor-hobbies {
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.tarjeta-hobbie {
+    width: 300px;
+    background: linear-gradient(135deg, #ffffff, #e2f7ef);
+    border-radius: 22px;
+    padding: 18px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+
+.tarjeta-hobbie img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 18px;
+    margin-bottom: 15px;
+}
+
+.tarjeta-hobbie h3 {
+    color: var(--color-primario);
+    margin-bottom: 10px;
+    font-size: 1.2rem;
+}
+
+.tarjeta-hobbie p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+.tarjeta-hobbie:hover {
+    transform: translateY(-5px);
+    transition: 0.3s;
+}
+
+#hobbies .boton {
+    margin-top: 35px;
+}
+
+
+/* ===================================================
+   SECCIÓN VIAJES
+   =================================================== */
+
+#viajes {
+    text-align: center;
+    padding: 80px 20px;
+    flex: 1;
+}
+
+#viajes h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+    color: var(--color-primario);
+}
+
+.intro-viajes {
+    max-width: 650px;
+    margin: 0 auto 40px;
+    font-size: 1.05rem;
+}
+
+.viaje {
+    max-width: 850px;
+    margin: 25px auto;
+    background: linear-gradient(135deg, #ffffff, #e2f7ef);
+    border-radius: 22px;
+    padding: 22px;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    text-align: left;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+.viaje img {
+    width: 230px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 18px;
+}
+
+.viaje h3 {
+    color: var(--color-primario);
+    margin-bottom: 10px;
+    font-size: 1.4rem;
+}
+
+.viaje p {
+    font-size: 1rem;
+    line-height: 1.7;
+}
+
+.viaje:hover {
+    transform: translateY(-5px);
+    transition: 0.3s;
+}
+
+#viajes .boton {
+    margin-top: 35px;
+}
+
+
+/* ===================================================
+   SECCIÓN PERSONAS IMPORTANTES
+   =================================================== */
+
+#personas-importantes {
+    text-align: center;
+    padding: 80px 20px;
+    flex: 1;
+}
+
+#personas-importantes h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+    color: var(--color-primario);
+}
+
+.intro-personas {
+    max-width: 650px;
+    margin: 0 auto 40px;
+    font-size: 1.05rem;
+}
+
+.bloque-personas {
+    max-width: 900px;
+    margin: 35px auto;
+    padding: 35px;
+    background: linear-gradient(135deg, #ffffff, #edfdf6);
+    border-radius: 30px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+}
+
+.bloque-personas h3 {
+    color: var(--color-primario);
+    font-size: 1.8rem;
+    margin-bottom: 25px;
+}
+
+.galeria-personas {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-bottom: 25px;
+}
+
+.galeria-personas img {
+    width: 330px;
+    height: 230px;
+    object-fit: cover;
+    object-position: center;
+    background-color: white;
+    border-radius: 22px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.10);
+}
+
+.bloque-personas p {
+    max-width: 720px;
+    margin: auto;
+    font-size: 1rem;
+    line-height: 1.8;
+}
+
+/* FOTO DESTACADA */
+
+.recuerdo-especial {
+    max-width: 980px;
+    margin: 60px auto 35px;
+    padding: 40px;
+    background: linear-gradient(135deg, #d8f5ea, #e7faf4, #dff4ff);
+    border-radius: 35px;
+    box-shadow: 0 12px 30px rgba(123, 200, 164, 0.25);
+}
+
+.recuerdo-especial h3 {
+    color: #4fa384;
+    font-size: 2rem;
+    margin-bottom: 25px;
+}
+
+.recuerdo-especial img {
+    width: auto;
+    max-width: 100%;
+    max-height: 520px;
+
+    object-fit: contain;
+
+    background-color: transparent;
+
+    padding: 0;
+
+    border-radius: 30px;
+
+    margin-bottom: 25px;
+
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.recuerdo-especial {
+    text-align: center;
+}
+
+#personas-importantes .boton {
+    margin-top: 35px;
+}
+
+
+/* ===================================================
+   SECCIÓN EDUCACIÓN
+   =================================================== */
+
+#educacion {
+    padding: 80px 20px;
+    text-align: center;
+    flex: 1;
+}
+
+#educacion h2 {
+    font-size: 2rem;
+    color: var(--color-primario);
+    margin-bottom: 15px;
+}
+
+.intro-educacion {
+    max-width: 700px;
+    margin: 0 auto 50px;
+    font-size: 1.05rem;
+}
+
+/* BLOQUES DE EDUCACIÓN */
+
+.bloque-educacion {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 30px;
+
+    display: flex;
+    align-items: center;
+    gap: 30px;
+
+    background: linear-gradient(
+        135deg,
+        #ffffff 0%,
+        #edfdf6 100%
+    );
+
+    border-radius: 28px;
+
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+
+    text-align: left;
+}
+
+.bloque-educacion img {
+    width: 180px;
+    height: 180px;
+
+    object-fit: contain;
+
+    background-color: white;
+
+    padding: 15px;
+
+    border-radius: 20px;
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.bloque-educacion h3 {
+    color: var(--color-primario);
+    margin-bottom: 10px;
+    font-size: 1.4rem;
+}
+
+.bloque-educacion p {
+    line-height: 1.8;
+}
+
+/* TARJETA DE METAS */
+
+.metas {
+    max-width: 900px;
+
+    margin: 50px auto 0;
+
+    padding: 40px;
+
+    background: linear-gradient(
+        135deg,
+        #d8f5ea 0%,
+        #e7faf4 50%,
+        #dff4ff 100%
+    );
+
+    border-radius: 35px;
+
+    box-shadow:
+        0 10px 25px rgba(123, 200, 164, 0.20),
+        0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.metas h3 {
+    color: #4fa384;
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+}
+
+.metas p {
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.9;
+    font-size: 1.05rem;
+}
